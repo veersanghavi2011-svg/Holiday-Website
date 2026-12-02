@@ -1,9 +1,42 @@
-img{
-    width: 200px
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
 }
-body{
-    text-align: center;
-    font-family: "Arial";
-    background: azure;
-    color: purple;
+
+h1 {
+  color: #b30000;
+}
+
+h2 {
+  color: #1e5631;
+  margin-top: 30px;
+}
+
+img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 20px 0;
+  border: 1px solid #dddddd;
+}
+
+ul {
+  background-color: #ffffff;
+  padding: 20px 40px;
+  border: 1px solid #dddddd;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #666666;
 }
